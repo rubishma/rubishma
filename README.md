@@ -5,7 +5,7 @@
   <img src="assets/hs.png" width="100%" alt="海枢 · 跨境运费对账。本机测试 100 万行模拟账单，账单与应付同为 520 万美元，逐包查出 16,000 笔差异，多收、少收各 8,000 美元。打开演示。">
 </picture></a></p>
 
-<p><strong><a href="https://rubishma.github.io/haishu/">海枢演示</a></strong> · <a href="https://rubishma.github.io/haishu/#case">抵扣跟进</a> · <a href="https://rubishma.github.io/haishu/#tech">运维复验</a> · <a href="https://rubishma.github.io/haishu/#screens">实机演示</a></p>
+<p><strong><a href="https://rubishma.github.io/haishu/">海枢演示</a></strong> · <a href="https://rubishma.github.io/haishu/#case">抵扣跟进</a> · <a href="https://rubishma.github.io/haishu/#tech">运维复验</a> · <a href="https://rubishma.github.io/haishu/#screens">录像</a></p>
 
 <p>60 万笔模拟订单分成了 80 万个包裹。我按包裹号核对出库记录，按合同价重算基础运费和偏远地区附加费。多收、少收分别开工单，点开就能查到原账单和计价依据。</p>
 
@@ -19,7 +19,7 @@
   <img src="assets/ops.png" width="100%" alt="PackBrief · 店铺经营分析。模拟店铺净销售额增长 19.7%，贡献利润仅增长 0.8%。">
 </picture></a></p>
 
-<p>对比模拟店铺前后各 14 天的报表，广告费和履约成本也在涨。我查到一个搜索词花了 210.28 美元，有 320 次点击，却没带来一笔归因订单。<br>
+<p>对比模拟店铺前后各 14 天，广告费和履约成本也在涨。一个搜索词花了 210.28 美元，320 次点击没有带来归因订单。<br>
 <a href="https://rubishma.github.io/packbrief-ai-ops/showcase/">经营分析</a> · <a href="https://rubishma.github.io/packbrief-ai-ops/portfolio/desk.html">值班演练</a> · <a href="https://rubishma.github.io/packbrief-ai-ops/portfolio/brief.pdf">简报</a> · <a href="https://rubishma.github.io/packbrief-ai-ops/portfolio/PackBrief.xlsx">Excel</a></p>
 
 <p><a href="https://rubishma.github.io/dispatch-check/"><picture>
