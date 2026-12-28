@@ -5,9 +5,10 @@
 <p><strong>100 万行模拟账单 · 16,000 笔差异</strong></p>
 
 <p><a href="https://rubishma.github.io/haishu/"><picture>
-  <source media="(max-width: 959px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rubishma/rubishma/main/assets/hs-case-sm-dark.png">
-  <source media="(max-width: 959px)" srcset="https://raw.githubusercontent.com/rubishma/rubishma/main/assets/hs-case-sm.png">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rubishma/rubishma/main/assets/hs-case-dark.png">
+  <source media="(max-width: 959px) and (prefers-color-scheme: dark)" srcset="https://rubishma.github.io/haishu/profile-preview/hs-case-sm-dark.png">
+  <source media="(max-width: 959px)" srcset="https://rubishma.github.io/haishu/profile-preview/hs-case-sm.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://rubishma.github.io/haishu/profile-preview/hs-case-dark.png">
+  <source media="(min-width: 960px)" srcset="https://rubishma.github.io/haishu/profile-preview/hs-case.png">
   <img src="assets/hs-case.png" width="100%" alt="海枢 · 跨境运费对账。两个包裹各应付 6 美元，账单分别收了 5 和 7 美元。点开查看原始收费明细。">
 </picture></a></p>
 
@@ -16,9 +17,10 @@
 <a href="https://rubishma.github.io/haishu/#case">抵扣</a> · <a href="https://rubishma.github.io/haishu/#tech">恢复</a> · <a href="https://rubishma.github.io/haishu/#screens">录像</a> · <a href="https://rubishma.github.io/haishu/history.html">历程</a> · <a href="https://github.com/rubishma/haishu/blob/main/outputs/生产化强化_S0/强化报告.md">报告</a> · <a href="https://github.com/rubishma/haishu">源码</a></p>
 
 <p><a href="https://rubishma.github.io/packbrief-ai-ops/showcase/"><picture>
-  <source media="(max-width: 959px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rubishma/rubishma/main/assets/ops-case-sm-dark.png">
-  <source media="(max-width: 959px)" srcset="https://raw.githubusercontent.com/rubishma/rubishma/main/assets/ops-case-sm.png">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rubishma/rubishma/main/assets/ops-case-dark.png">
+  <source media="(max-width: 959px) and (prefers-color-scheme: dark)" srcset="https://rubishma.github.io/packbrief-ai-ops/profile-preview/ops-case-sm-dark.png">
+  <source media="(max-width: 959px)" srcset="https://rubishma.github.io/packbrief-ai-ops/profile-preview/ops-case-sm.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://rubishma.github.io/packbrief-ai-ops/profile-preview/ops-case-dark.png">
+  <source media="(min-width: 960px)" srcset="https://rubishma.github.io/packbrief-ai-ops/profile-preview/ops-case.png">
   <img src="assets/ops-case.png" width="100%" alt="PackBrief · 模拟店铺广告复核。双层旅行收纳包匹配到 laptop sleeve，花费 210.28 美元，320 次点击，7 天归因订单为零。">
 </picture></a></p>
 
@@ -26,9 +28,10 @@
 <a href="https://rubishma.github.io/packbrief-ai-ops/showcase/">店铺分析</a> · <a href="https://rubishma.github.io/packbrief-ai-ops/portfolio/desk.html">值班演练</a> · <a href="https://rubishma.github.io/packbrief-ai-ops/portfolio/brief.pdf">简报</a> · <a href="https://rubishma.github.io/packbrief-ai-ops/portfolio/PackBrief.xlsx">Excel</a></p>
 
 <p><a href="https://rubishma.github.io/dispatch-check/"><picture>
-  <source media="(max-width: 959px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rubishma/rubishma/main/assets/auto-case-sm-dark.png">
-  <source media="(max-width: 959px)" srcset="https://raw.githubusercontent.com/rubishma/rubishma/main/assets/auto-case-sm.png">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rubishma/rubishma/main/assets/auto-case-dark.png">
+  <source media="(max-width: 959px) and (prefers-color-scheme: dark)" srcset="https://rubishma.github.io/dispatch-check/profile-preview/auto-case-sm-dark.png">
+  <source media="(max-width: 959px)" srcset="https://rubishma.github.io/dispatch-check/profile-preview/auto-case-sm.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://rubishma.github.io/dispatch-check/profile-preview/auto-case-dark.png">
+  <source media="(min-width: 960px)" srcset="https://rubishma.github.io/dispatch-check/profile-preview/auto-case.png">
   <img src="assets/auto-case.png" width="100%" alt="发货异常核对助手。模拟订单 OD002 从待催仓变为已解除，原备注“已联系仓库”仍在。">
 </picture></a></p>
 
