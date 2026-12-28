@@ -5,7 +5,7 @@
   <img src="assets/hs.png" width="100%" alt="海枢 · 运费核查与抵扣跟进。模拟账单多收 6 美元，已抵 4 美元，待抵 2 美元。点击打开互动演示。">
 </picture></a></p>
 
-<p><strong><a href="https://rubishma.github.io/haishu/">海枢互动演示 ↗</a></strong> · <a href="https://github.com/rubishma/haishu/tree/main/evidence">实测记录</a> · <a href="https://github.com/rubishma/haishu">项目源码</a></p>
+<p><strong><a href="https://rubishma.github.io/haishu/">海枢演示</a></strong> · <a href="https://rubishma.github.io/haishu/history.html">版本历程</a> · <a href="https://github.com/rubishma/haishu/tree/main/evidence">实测记录</a> · <a href="https://github.com/rubishma/haishu">源码</a></p>
 
 <p>我在海枢里核对了一张 20 美元的模拟账单。仓库只发了两个包裹，账单上却有三笔基础运费。查过出库记录，确认没有补发，我把重复的那笔列入工单，保留了有凭证的偏远地区附加费。</p>
 
