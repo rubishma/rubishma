@@ -1,41 +1,42 @@
 <h2>刘霏 · 个人作品集</h2>
 
 <p><a href="https://rubishma.github.io/haishu/"><picture>
-  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/rubishma/rubishma/main/assets/hs-mobile.png">
-  <img src="assets/hs.png" width="100%" alt="海枢 · 运费核查与抵扣跟进。模拟账单多收 6 美元，已抵 4 美元，待抵 2 美元。点击打开互动演示。">
+  <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/rubishma/rubishma/main/assets/hs-mobile.png?v=2">
+  <img src="assets/hs.png" width="100%" alt="海枢 · 跨境运费对账。本机测试 100 万行模拟账单，账单与应付同为 520 万美元，逐包查出 16,000 笔差异，多收、少收各 8,000 美元。打开演示。">
 </picture></a></p>
 
-<p><strong><a href="https://rubishma.github.io/haishu/">海枢演示</a></strong> · <a href="https://rubishma.github.io/haishu/history.html">版本历程</a> · <a href="https://github.com/rubishma/haishu/tree/main/evidence">实测记录</a> · <a href="https://github.com/rubishma/haishu">源码</a></p>
+<p><strong><a href="https://rubishma.github.io/haishu/">海枢演示</a></strong> · <a href="https://rubishma.github.io/haishu/#case">抵扣跟进</a> · <a href="https://rubishma.github.io/haishu/#tech">运维复验</a> · <a href="https://rubishma.github.io/haishu/#screens">实机演示</a></p>
 
-<p>我在海枢里核对了一张 20 美元的模拟账单。仓库只发了两个包裹，账单上却有三笔基础运费。查过出库记录，确认没有补发，我把重复的那笔列入工单，保留了有凭证的偏远地区附加费。</p>
+<p>60 万笔模拟订单分成了 80 万个包裹。我按包裹号核对出库记录，按合同价重算基础运费和偏远地区附加费。多收、少收分别开工单，点开就能查到原账单和计价依据。</p>
 
-<p>这张工单一度结清。后来财务撤销了第二笔抵扣，<strong>还有 2 美元要跟进</strong>。我把 PostgreSQL 备份还原到新库，核对了 13 张表和 8 份原件。最后一笔撤销记录和这 2 美元都在。</p>
+<p>本机复测时，用原始单据重新计价。系统生成的 <strong>16,000 张工单</strong>与逐行核算结果一致。<br>
+<a href="https://github.com/rubishma/haishu/blob/main/outputs/生产化强化_S0/强化报告.md">百万行实测报告</a> · <a href="https://rubishma.github.io/haishu/history.html">版本历程</a> · <a href="https://github.com/rubishma/haishu">项目源码</a></p>
 
-<h3>更多项目</h3>
+<h3>其他项目</h3>
 
 <p><a href="https://rubishma.github.io/packbrief-ai-ops/showcase/"><picture>
-  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/rubishma/rubishma/main/assets/ops-mobile.png">
-  <img src="assets/ops.png" width="100%" alt="PackBrief · 电商运营。净销售额增长 19.7%，贡献利润只增长 0.8%。">
+  <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/rubishma/rubishma/main/assets/ops-mobile.png?v=2">
+  <img src="assets/ops.png" width="100%" alt="PackBrief · 店铺经营分析。模拟店铺净销售额增长 19.7%，贡献利润仅增长 0.8%。">
 </picture></a></p>
 
-<p>用 Excel 对比前后各 14 天的经营数据，发现广告费和履约成本也在上涨。其中一个搜索词花了 210.28 美元，没有带来归因订单。<br>
-<a href="https://rubishma.github.io/packbrief-ai-ops/showcase/">案例</a> · <a href="https://rubishma.github.io/packbrief-ai-ops/portfolio/desk.html">值班</a> · <a href="https://rubishma.github.io/packbrief-ai-ops/portfolio/brief.pdf">简报</a> · <a href="https://rubishma.github.io/packbrief-ai-ops/portfolio/PackBrief.xlsx">Excel 报表</a></p>
+<p>对比模拟店铺前后各 14 天的报表，广告费和履约成本也在涨。我查到一个搜索词花了 210.28 美元，有 320 次点击，却没带来一笔归因订单。<br>
+<a href="https://rubishma.github.io/packbrief-ai-ops/showcase/">经营分析</a> · <a href="https://rubishma.github.io/packbrief-ai-ops/portfolio/desk.html">值班演练</a> · <a href="https://rubishma.github.io/packbrief-ai-ops/portfolio/brief.pdf">简报</a> · <a href="https://rubishma.github.io/packbrief-ai-ops/portfolio/PackBrief.xlsx">Excel</a></p>
 
 <p><a href="https://rubishma.github.io/dispatch-check/"><picture>
-  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/rubishma/rubishma/main/assets/auto-mobile.png">
-  <img src="assets/auto.png" width="100%" alt="发货异常核对助手 · 30 笔订单中，4 笔待催仓，2 笔缺运单号。">
+  <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/rubishma/rubishma/main/assets/auto-mobile.png?v=2">
+  <img src="assets/auto.png" width="100%" alt="发货异常核对助手。30 笔模拟订单中，4 笔待催仓，2 笔缺运单号。">
 </picture></a></p>
 
-<p>用影刀下载报表，按订单号核对出库记录。同一份报表再跑一次，飞书没有新增记录。补单后只更新了对应订单，“已联系仓库”的备注还在。<br>
+<p>用影刀下载报表，按订单号核对 30 笔模拟订单和 25 条出库记录。重跑时，飞书没有新增记录。补录一笔出库后，只更新了对应订单，备注“已联系仓库”还在。<br>
 <a href="https://rubishma.github.io/dispatch-check/">核对演示</a> · <a href="https://github.com/rubishma/dispatch-check/blob/main/docs/evidence/daily.md">异常日报</a> · <a href="https://github.com/rubishma/dispatch-check/blob/main/docs/实测记录.md">飞书实测</a></p>
 
 <p><a href="https://github.com/rubishma/rubishma/blob/main/recovery.md"><picture>
-  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/rubishma/rubishma/main/assets/it-mobile.png">
-  <img src="assets/it.png" width="100%" alt="巡小站 · 重建容器后，51 条检查记录和 3 次故障事件都在。">
+  <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/rubishma/rubishma/main/assets/it-mobile.png?v=2">
+  <img src="assets/it.png" width="100%" alt="巡小站 · 网站巡检。重建容器后，51 条检查记录和 3 次故障事件都在。">
 </picture></a></p>
 
-<p>我关掉本机测试网站，等巡检连续报错后再重启。巡小站把这几次失败记为同一次故障，网站恢复后自动更新状态。<br>
+<p>停掉本机测试网站后，连续几次连接失败都记在同一次故障里。我重建容器，查到原来的检查记录和故障事件都在，又把 SQLite 备份还原到新文件，逐行核对了 4 张表。<br>
 <a href="https://github.com/rubishma/rubishma/blob/main/recovery.md">故障演练</a> · <a href="https://github.com/rubishma/xunxiaozhan/blob/main/docs/architecture.md">系统架构</a> · <a href="https://github.com/rubishma/xunxiaozhan/blob/main/docs/stage-13-container-backup.md">备份恢复</a></p>
 
 <hr>
-<p>四个项目均为个人练习，开发中使用了 AI 辅助。店铺与单据为模拟数据，飞书同步和本机故障恢复经过实际测试。</p>
+<p>以上为个人项目，开发中使用了 AI 辅助。店铺和单据为模拟数据，飞书同步与本机故障恢复做过实测。</p>
