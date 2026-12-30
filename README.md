@@ -1,6 +1,6 @@
 <h2>刘霏 · 个人作品集</h2>
 
-<p><strong><a href="https://rubishma.github.io/haishu/">海枢对账</a></strong> · <a href="https://rubishma.github.io/packbrief-ai-ops/showcase/">店铺分析</a> · <a href="https://rubishma.github.io/dispatch-check/">发货核对</a> · <a href="https://github.com/rubishma/rubishma/blob/main/recovery.md">巡检</a></p>
+<p><strong><a href="https://rubishma.github.io/haishu/">海枢对账</a></strong> · <a href="https://rubishma.github.io/retrolife/">拾光家居</a> · <a href="https://rubishma.github.io/commerceflow/">商流运营</a> · <a href="https://rubishma.github.io/packbrief-ai-ops/showcase/">店铺分析</a> · <a href="https://rubishma.github.io/dispatch-check/">发货核对</a> · <a href="https://github.com/rubishma/rubishma/blob/main/recovery.md">巡检</a></p>
 
 <p><strong>100 万行模拟账单 · 16,000 笔差异</strong></p>
 
@@ -15,6 +15,26 @@
 <p>两个包裹各应付 6 美元，账单却收了 5 美元和 7 美元。合计都是 12 美元，只看总额就会漏掉两笔差异。<br>
 逐包核对后，多收与少收各 8,000 美元，分别建单。本机按原始单据复算，结果与工单逐笔一致。<br>
 <a href="https://rubishma.github.io/haishu/#case">抵扣</a> · <a href="https://rubishma.github.io/haishu/#tech">恢复</a> · <a href="https://rubishma.github.io/haishu/#screens">录像</a> · <a href="https://rubishma.github.io/haishu/history.html">历程</a> · <a href="https://github.com/rubishma/haishu/blob/main/outputs/生产化强化_S0/强化报告.md">报告</a> · <a href="https://github.com/rubishma/haishu">源码</a></p>
+
+<p><strong>拾光 RetroLife · AIGC 家居品牌视觉设计</strong></p>
+
+<p><a href="https://rubishma.github.io/retrolife/"><picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/rubishma/rubishma/main/assets/retrolife-sm.jpg">
+  <img src="assets/retrolife.jpg" width="100%" alt="拾光 RetroLife · 橙色蘑菇台灯，白天也发光。打开家居视觉作品集。">
+</picture></a></p>
+
+<p>同一盏灯，怎么从白天的书桌走进夜晚的卧室？先确定灯罩、底座和黄铜开关，再用母版换景，逐张核对比例和光影。这个虚拟品牌收录七款概念商品、三套电商详情页和五组家居空间。<br>
+<a href="https://rubishma.github.io/retrolife/#case-L01">台灯案例</a> · <a href="https://rubishma.github.io/retrolife/#process">修改前后</a> · <a href="https://rubishma.github.io/retrolife/RetroLife-HR.pdf">11 页精选</a> · <a href="https://rubishma.github.io/retrolife/RetroLife-Full.pdf">32 页全册</a> · <a href="https://github.com/rubishma/retrolife/blob/main/CHANGELOG.md">版本历程</a> · <a href="https://github.com/rubishma/retrolife">设计源文件</a></p>
+
+<p><strong>商流 CommerceFlow · 电商运营自动化</strong></p>
+
+<p><a href="https://rubishma.github.io/commerceflow/"><picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/rubishma/rubishma/main/assets/commerceflow-sm.jpg">
+  <img src="assets/commerceflow.jpg" width="100%" alt="商流 · 十套文案中混入一套禁词。点开查看批量审核、问题定位和单独放行过程。">
+</picture></a></p>
+
+<p>从一张新品表开始，核对负库存、生成草稿、审核改动。商品改价后，系统会拦住沿用旧价格的稿件。五条 n8n 工作流已在本机用模拟数据运行，默认用离线规则生成内容。<br>
+<a href="https://rubishma.github.io/commerceflow/#flow">流程截图</a> · <a href="https://rubishma.github.io/commerceflow/samples/report.pdf">模拟周报</a> · <a href="https://github.com/rubishma/commerceflow/tree/main/samples">交付样例</a> · <a href="https://github.com/rubishma/commerceflow/blob/main/VERSIONS.md">四版对比</a> · <a href="https://github.com/rubishma/commerceflow">源码</a></p>
 
 <p><a href="https://rubishma.github.io/packbrief-ai-ops/showcase/"><picture>
   <source media="(max-width: 959px) and (prefers-color-scheme: dark)" srcset="https://rubishma.github.io/packbrief-ai-ops/profile-preview/ops-case-sm-dark.png">
